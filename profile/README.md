@@ -11,6 +11,7 @@ Somos un equipo de estudiantes de Ingeniería en Sistemas de Información (UTN F
 | HackLab 2025 | 9.º de 13 | 28.º de 74 | [Ver en LinkedIn](https://www.linkedin.com/posts/gonzaorban_hacklab-2025-competencia-nacional-de-ugcPost-7382128482476183552-OCux/) |
 | HackLab 2026 | 🥈 2.º de 22 | 5.º de 115 | [Ver en LinkedIn](https://www.linkedin.com/posts/gastonloveras_hacklab-2026-segundo-a%C3%B1o-participando-share-7515868295930085376-hXFw/) |
 | Rally Latinoamericano de Innovación 2026 | 🥈 2.º de 18 (Impacto Social) | — | [Ver en LinkedIn](https://www.linkedin.com/posts/gonzaorban_2do-puesto-a-nivel-sede-en-el-rally-latinoamericano-ugcPost-7520937786594500608-Gi2-/) |
+| Quantum Jam 2026 | — | 🥇 1.º de 20 | [Ver en LinkedIn](https://lnkd.in/p/dGJsASNv) |
 
 ## 👥 Integrantes
 
@@ -37,7 +38,9 @@ Gracias a quienes sumaron en nuestros proyectos:
 [Lorenzo Arduino](https://github.com/lorenzoarduinoh) ·
 [Lucas Kalchichen](https://github.com/lucaskalchichen) ·
 [Matías González](https://github.com/matiasgzlez) ·
-[Lautaro Sandoval](https://github.com/sandobaitt)
+[Lautaro Sandoval](https://github.com/sandobaitt) ·
+[AgusOrq](https://github.com/AgusOrq) ·
+[CarlaU13](https://github.com/CarlaU13)
 
 ## 📬 Contacto
 
