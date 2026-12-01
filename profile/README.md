@@ -37,7 +37,9 @@ Gracias a quienes sumaron en nuestros proyectos:
 [Lorenzo Arduino](https://github.com/lorenzoarduinoh) ·
 [Lucas Kalchichen](https://github.com/lucaskalchichen) ·
 [Matías González](https://github.com/matiasgzlez) ·
-[Lautaro Sandoval](https://github.com/sandobaitt)
+[Lautaro Sandoval](https://github.com/sandobaitt) ·
+[AgusOrq](https://github.com/AgusOrq) ·
+[CarlaU13](https://github.com/CarlaU13)
 
 ## 📬 Contacto
 
