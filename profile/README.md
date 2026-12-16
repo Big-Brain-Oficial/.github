@@ -14,7 +14,7 @@ Somos un equipo de estudiantes de Ingeniería en Sistemas de Información (UTN F
 | [HackLab 2026](https://gissic.frc.utn.edu.ar/hacklab-utn2026/) | 🥈 2.º de 22 | 5.º de 115 | [LinkedIn](https://www.linkedin.com/posts/gastonloveras_hacklab-2026-segundo-a%C3%B1o-participando-share-7515868295930085376-hXFw/) | — |
 | Rally Latinoamericano de Innovación 2026 | 🥈 2.º de 18 (Impacto Social) | — | [LinkedIn](https://www.linkedin.com/posts/gonzaorban_2do-puesto-a-nivel-sede-en-el-rally-latinoamericano-ugcPost-7520937786594500608-Gi2-/) | [Caminito](https://github.com/Big-Brain-Oficial/Caminito) |
 
-### 📍 Presenciales en Buenos Aires
+### 📍 Hackathons presenciales en Buenos Aires
 
 | Competencia | Resultado | Publicación | Repositorio |
 |---|---|---|---|
