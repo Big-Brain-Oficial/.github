@@ -18,7 +18,7 @@ Somos un equipo de estudiantes de Ingeniería en Sistemas de Información (UTN F
 
 | Competencia | Resultado | Publicación |
 |---|---|---|
-| [Quantum Jam 2026](https://www.quantumjam.com.ar/) | 🥇 1.º de 20 | [LinkedIn](https://lnkd.in/p/dGJsASNv) · [CSITBA](https://csitba.web.app/news/quantumjam-2026-chaco-gano-la-segunda-edicion) · [TN](https://tn.com.ar/tecno/novedades/2026/11/29/cuatro-estudiantes-de-chaco-ganaron-una-competencia-de-computacion-cuantica/) |
+| [Quantum Jam 2026](https://csitba.web.app/news/quantumjam-2026-chaco-gano-la-segunda-edicion) | 🥇 1.º de 20 | [LinkedIn](https://lnkd.in/p/dGJsASNv) · [TN](https://tn.com.ar/tecno/novedades/2026/11/29/cuatro-estudiantes-de-chaco-ganaron-una-competencia-de-computacion-cuantica/) |
 | [Picanthon Ciberseguridad 2026](https://picanthon-cyber.vercel.app/) | 🥈 2.º de 13 | [LinkedIn](https://www.linkedin.com/posts/gonzaorban_segundo-puesto-en-picanthon-ciberseguridad-activity-7538644693463568384-bB78) |
 | [Ship BA](https://www.shipba.dev/) | Participantes (30 equipos) | — |
 
