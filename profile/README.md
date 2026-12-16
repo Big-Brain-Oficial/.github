@@ -50,7 +50,7 @@ Gracias a quienes sumaron en nuestros proyectos:
 [Lautaro Sandoval](https://github.com/sandobaitt) ·
 [AgusOrq](https://github.com/AgusOrq) ·
 [CarlaU13](https://github.com/CarlaU13) ·
-[tobiager](https://github.com/tobiager)
+[Tobias](https://github.com/tobiager)
 
 ## 📬 Contacto
 
